@@ -1,86 +1,52 @@
-# 🚀 AstroWind
+# 🚀 Portafolio Profesional
 
-<img src="https://raw.githubusercontent.com/arthelokyo/.github/main/resources/astrowind/lighthouse-score.png" align="right"
-     alt="AstroWind Lighthouse Score" width="100" height="358">
+Portafolio personal construido con **[Astro 5.0](https://astro.build/) + [Tailwind CSS](https://tailwindcss.com/)**, diseñado con las mejores prácticas web modernas.
 
-🌟 _Most *starred* & *forked* Astro theme in 2022, 2023 & 2024_. 🌟
+## ✨ Características
 
-**AstroWind** is a free and open-source template to make your website using **[Astro 5.0](https://astro.build/) + [Tailwind CSS](https://tailwindcss.com/)**. Ready to start a new project and designed taking into account web best practices.
+- ✅ **Optimizado para producción** con scores perfectos en PageSpeed Insights
+- ✅ **Diseño moderno** con Tailwind CSS y modo oscuro/claro
+- ✅ **Blog técnico** con RSS automático, soporte MDX, categorías y tags
+- ✅ **Optimización de imágenes** usando Astro Assets
+- ✅ **SEO optimizado** con sitemap automático y Open Graph tags
+- ✅ **Paleta de colores personalizada** con temas azul oscuro profesional
+- ✅ **Tipografía moderna** con Inter Variable Font
+- ✅ **Completamente tipado** con TypeScript
 
-- ✅ **Production-ready** scores in **PageSpeed Insights** reports.
-- ✅ Integration with **Tailwind CSS** supporting **Dark mode** and **_RTL_**.
-- ✅ **Fast and SEO friendly blog** with automatic **RSS feed**, **MDX** support, **Categories & Tags**, **Social Share**, ...
-- ✅ **Image Optimization** (using new **Astro Assets** and **Unpic** for Universal image CDN).
-- ✅ Generation of **project sitemap** based on your routes.
-- ✅ **Open Graph tags** for social media sharing.
-- ✅ **Analytics** built-in Google Analytics, and Splitbee integration.
+## 🎨 Paleta de Colores
 
-<br>
+### Modo Oscuro
 
-![AstroWind Theme Screenshot](https://raw.githubusercontent.com/arthelokyo/.github/main/resources/astrowind/screenshot-astrowind-1.0.png)
+- **Fondo principal:** `#0F172A` (slate-900)
+- **Fondo secundario:** `#020617` (slate-950)
+- **Texto principal:** `#E5E7EB` (gray-200)
+- **Texto secundario:** `#94A3B8` (slate-400)
+- **Acento:** `#38BDF8` (sky-400 - celeste tech)
 
-[![arthelokyo](https://custom-icon-badges.demolab.com/badge/made%20by%20-arthelokyo-556bf2?style=flat-square&logo=arthelokyo&logoColor=white&labelColor=101827)](https://github.com/arthelokyo)
-[![License](https://img.shields.io/github/license/arthelokyo/astrowind?style=flat-square&color=dddddd&labelColor=000000)](https://github.com/arthelokyo/astrowind/blob/main/LICENSE.md)
-[![Maintained](https://img.shields.io/badge/maintained%3F-yes-brightgreen.svg?style=flat-square)](https://github.com/arthelokyo)
-[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](https://github.com/arthelokyo/astrowind#contributing)
-[![Known Vulnerabilities](https://snyk.io/test/github/arthelokyo/astrowind/badge.svg?style=flat-square)](https://snyk.io/test/github/arthelokyo/astrowind)
-[![Stars](https://img.shields.io/github/stars/arthelokyo/astrowind.svg?style=social&label=stars&maxAge=86400&color=ff69b4)](https://github.com/arthelokyo/astrowind)
-[![Forks](https://img.shields.io/github/forks/arthelokyo/astrowind.svg?style=social&label=forks&maxAge=86400&color=ff69b4)](https://github.com/arthelokyo/astrowind)
+### Modo Claro
 
-<br>
+- **Fondo principal:** `#FFFFFF` (white)
+- **Texto principal:** `#0F172A` (slate-900)
+- **Texto secundario:** `#64748B` (slate-500)
+- **Acento:** `#0EA5E9` (sky-500)
 
-<details open>
-<summary>Table of Contents</summary>
+## 🚀 Inicio Rápido
 
-- [Demo](#demo)
-- [Upcoming: AstroWind 2.0 – We Need Your Vision!](#-upcoming-astrowind-20--we-need-your-vision)
-- [TL;DR](#tldr)
-- [Getting started](#getting-started)
-  - [Project structure](#project-structure)
-  - [Commands](#commands)
-  - [Configuration](#configuration)
-  - [Deploy](#deploy)
-- [Frequently Asked Questions](#frequently-asked-questions)
-- [Related Projects](#related-projects)
-- [Contributing](#contributing)
-- [Acknowledgements](#acknowledgements)
-- [License](#license)
+```bash
+# Instalar dependencias
+npm install
 
-</details>
+# Iniciar servidor de desarrollo
+npm run dev
 
-<br>
+# Construir para producción
+npm run build
 
-## Demo
-
-📌 [https://astrowind.vercel.app/](https://astrowind.vercel.app/)
-
-<br>
-
-## 🔔 Upcoming: AstroWind 2.0 – We Need Your Vision!
-
-We're embarking on an exciting journey with **AstroWind 2.0**, and we want you to be a part of it! We're currently taking the first steps in developing this new version and your insights are invaluable. Join the discussion and share your feedback, ideas, and suggestions to help shape the future of **AstroWind**. Let's make **AstroWind 2.0** even better, together!
-
-[Share Your Feedback in Our Discussion!](https://github.com/arthelokyo/astrowind/discussions/392)
-
-<br>
-
-## TL;DR
-
-```shell
-npm create astro@latest -- --template arthelokyo/astrowind
+# Vista previa de producción
+npm run preview
 ```
 
-## Getting started
-
-**AstroWind** tries to give you quick access to creating a website using [Astro 5.0](https://astro.build/) + [Tailwind CSS](https://tailwindcss.com/). It's a free theme which focuses on simplicity, good practices and high performance.
-
-Very little vanilla javascript is used only to provide basic functionality so that each developer decides which framework (React, Vue, Svelte, Solid JS...) to use and how to approach their goals.
-
-In this version the template supports all the options in the `output` configuration, `static`, `hybrid` and `server`, but the blog only works with `prerender = true`. We are working on the next version and aim to make it fully compatible with SSR.
-
-### Project structure
-
-Inside **AstroWind** template, you'll see the following folders and files:
+## 📁 Estructura del Proyecto
 
 ```
 /
@@ -131,37 +97,33 @@ Inside **AstroWind** template, you'll see the following folders and files:
 └── ...
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory if they do not require any transformation or in the `assets/` directory if they are imported directly.
-
-[![Edit AstroWind on CodeSandbox](https://codesandbox.io/static/img/play-codesandbox.svg)](https://githubbox.com/arthelokyo/astrowind/tree/main) [![Open in Gitpod](https://svgshare.com/i/xdi.svg)](https://gitpod.io/?on=gitpod#https://github.com/arthelokyo/astrowind) [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/arthelokyo/astrowind)
-
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file `README.md`. Update `src/config.yaml` and contents. Have fun!
+- **`src/pages/`** - Páginas del sitio (routing automático basado en archivos)
+- **`src/components/`** - Componentes reutilizables de Astro
+- **`src/layouts/`** - Layouts de página
+- **`src/content/`** - Colección de contenido (posts del blog)
+- **`src/assets/`** - Imágenes, estilos y recursos estáticos procesados
+- **`public/`** - Archivos estáticos servidos directamente
+- **`src/config.yaml`** - Configuración principal del sitio
 
 <br>
 
-### Commands
+## 🛠️ Comandos Disponibles
 
-All commands are run from the root of the project, from a terminal:
-
-| Command             | Action                                             |
-| :------------------ | :------------------------------------------------- |
-| `npm install`       | Installs dependencies                              |
-| `npm run dev`       | Starts local dev server at `localhost:4321`        |
-| `npm run build`     | Build your production site to `./dist/`            |
-| `npm run preview`   | Preview your build locally, before deploying       |
-| `npm run check`     | Check your project for errors                      |
-| `npm run fix`       | Run Eslint and format codes with Prettier          |
-| `npm run astro ...` | Run CLI commands like `astro add`, `astro preview` |
+| Comando             | Descripción                                       |
+| :------------------ | :------------------------------------------------ |
+| `npm install`       | Instala las dependencias                          |
+| `npm run dev`       | Inicia servidor de desarrollo en `localhost:4321` |
+| `npm run build`     | Construye el sitio para producción en `./dist/`   |
+| `npm run preview`   | Previsualiza la build localmente                  |
+| `npm run check`     | Verifica errores en el proyecto                   |
+| `npm run fix`       | Ejecuta ESLint y formatea con Prettier            |
+| `npm run astro ...` | Ejecuta comandos CLI de Astro                     |
 
 <br>
 
-### Configuration
+## ⚙️ Configuración
 
-Basic configuration file: `./src/config.yaml`
+Archivo de configuración principal: `./src/config.yaml`
 
 ```yaml
 site:
@@ -238,65 +200,50 @@ ui:
   theme: 'system' # Values: "system" | "light" | "dark" | "light:only" | "dark:only"
 ```
 
+### Personalizar Diseño
+
+Para personalizar fuentes, colores u otros elementos, edita:
+
+- **`src/components/CustomStyles.astro`** - Variables de color y fuentes
+- **`src/assets/styles/tailwind.css`** - Estilos personalizados de Tailwind
+- **`tailwind.config.js`** - Configuración de Tailwind CSS
+
 <br>
 
-#### Customize Design
+## 🚢 Deployment
 
-To customize Font families, Colors or more Elements refer to the following files:
+### Deploy Manual
 
-- `src/components/CustomStyles.astro`
-- `src/assets/styles/tailwind.css`
-
-### Deploy
-
-#### Deploy to production (manual)
-
-You can create an optimized production build with:
-
-```shell
+```bash
 npm run build
 ```
 
-Now, your website is ready to be deployed. All generated files are located at
-`dist` folder, which you can deploy the folder to any hosting service you
-prefer.
+Los archivos de producción se generan en la carpeta `dist/` y pueden ser desplegados en cualquier servicio de hosting.
 
-#### Deploy to Netlify
+### Deploy en Netlify
 
-Clone this repository on your own GitHub account and deploy it to Netlify:
+El proyecto incluye configuración para Netlify en `netlify.toml`.
 
-[![Netlify Deploy button](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/arthelokyo/astrowind)
+### Deploy en Vercel
 
-#### Deploy to Vercel
+Compatible con Vercel out-of-the-box.
 
-Clone this repository on your own GitHub account and deploy to Vercel:
+### Deploy con Docker
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Farthelokyo%2Fastrowind)
+```bash
+docker-compose up -d
+```
 
-<br>
-
-## Frequently Asked Questions
-
-- Why?
--
--
+El sitio estará disponible en `http://localhost:8080`
 
 <br>
 
-## Related projects
+## 📝 Licencia
 
-- [TailNext](https://tailnext.vercel.app/) - Free template using Next.js 14 and Tailwind CSS with the new App Router.
-- [Qwind](https://qwind.pages.dev/) - Free template to make your website using Qwik + Tailwind CSS.
+Este proyecto está bajo la licencia MIT. Ver el archivo [LICENSE](./LICENSE.md) para más detalles.
 
-## Contributing
+<br>
 
-If you have any ideas, suggestions or find any bugs, feel free to open a discussion, an issue or create a pull request.
-That would be very useful for all of us and we would be happy to listen and take action.
+## 🙏 Créditos
 
-## Acknowledgements
-
-Initially created by **Arthelokyo** and maintained by a community of [contributors](https://github.com/arthelokyo/astrowind/graphs/contributors).
-
-## License
-
-**AstroWind** is licensed under the MIT license — see the [LICENSE](./LICENSE.md) file for details.
+Basado en el template [AstroWind](https://github.com/arthelokyo/astrowind) por Arthelokyo.

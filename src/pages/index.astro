@@ -2,7 +2,6 @@
 import Layout from '~/layouts/PageLayout.astro';
 
 import Hero from '~/components/widgets/Hero.astro';
-import Note from '~/components/widgets/Note.astro';
 import Features from '~/components/widgets/Features.astro';
 import Features2 from '~/components/widgets/Features2.astro';
 import Steps from '~/components/widgets/Steps.astro';
@@ -13,7 +12,7 @@ import Stats from '~/components/widgets/Stats.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
 
 const metadata = {
-  title: 'AstroWind — Free template for creating websites with Astro + Tailwind CSS',
+  title: 'Matias Varela — Técnico en Telecomunicaciones y Redes',
   ignoreTitleTemplate: true,
 };
 ---
@@ -25,78 +24,73 @@ const metadata = {
     actions={[
       {
         variant: 'primary',
-        text: 'Get template',
-        href: 'https://github.com/arthelokyo/astrowind',
-        target: '_blank',
-        icon: 'tabler:download',
+        text: 'Ver Habilidades',
+        href: '#habilidades',
+        icon: 'tabler:network',
       },
-      { text: 'Learn more', href: '#features' },
+      { text: 'Contactar', href: '/contact' },
     ]}
-    image={{ src: '~/assets/images/hero-image.png', alt: 'AstroWind Hero Image' }}
+    image={{ src: '~/assets/images/hero-image.png', alt: 'Imagen Hero' }}
   >
     <Fragment slot="title">
-      Free template for <span class="hidden xl:inline">creating websites with</span>
-      <span class="text-accent dark:text-white"> Astro 5.0</span> + Tailwind CSS
+      Hola, soy <span class="text-accent dark:text-white">Matias Varela</span>
+      <span class="hidden xl:inline"> Técnico en Telecomunicaciones y Redes</span>
     </Fragment>
 
     <Fragment slot="subtitle">
       <span class="hidden sm:inline">
-        <span class="font-semibold">AstroWind</span> is a free, customizable and production-ready template for Astro 5.0
-        + Tailwind CSS.</span
-      >
-      <span class="block mb-1 sm:hidden font-bold text-blue-600">AstroWind: Production-ready.</span>
-      Suitable for Startups, Small Business, SaaS websites, Professional Portfolios, Marketing websites, Landing Pages &
-      Blogs.
+        <span class="font-semibold">Egresado de la Universidad Técnica Federico Santa María.</span> Especialista en infraestructura
+        de red, configuración Cisco y Mikrotik.
+      </span>
+      <span class="block mb-1 sm:hidden font-bold text-cyan-teal">19 años - UTFSM</span>
+      Diseño, implemento y administro soluciones de red robustas y escalables.
     </Fragment>
   </Hero>
 
   <!-- Note Widget ******************* -->
 
-  <Note title="Philosophy:" description="Simplicity, Best Practices and High Performance" />
-
   <!-- Features Widget *************** -->
 
   <Features
-    id="features"
-    tagline="Features"
-    title="What you get with AstroWind"
-    subtitle="One of the most professional and comprehensive templates currently on the market. Most starred & forked Astro theme in 2022, 2023 and 2024."
+    id="habilidades"
+    tagline="Competencias Técnicas"
+    title="Soluciones de red profesionales"
+    subtitle="Especialista en infraestructura de telecomunicaciones, configuración de equipos de red y administración de servidores."
     items={[
       {
-        title: 'Astro + Tailwind CSS Integration',
+        title: 'Cisco Networking',
         description:
-          'A seamless integration between two great frameworks that offer high productivity, performance and versatility.',
-        icon: 'tabler:brand-tailwind',
+          'Diseño y despliegue con routers y switches Cisco. Configuración avanzada de protocolos y arquitecturas de red.',
+        icon: 'tabler:router',
       },
       {
-        title: 'Ready-to-use Components',
+        title: 'Protocolos de Red',
         description:
-          'Widgets made with Tailwind CSS ready to be used in Marketing Websites, SaaS, Blogs, Personal Profiles, Small Business...',
-        icon: 'tabler:components',
+          'Configuración experta de VLAN, NAT, ACL y OSPF. Implementación de soluciones de routing y switching avanzadas.',
+        icon: 'tabler:network',
       },
       {
-        title: 'Best Practices',
+        title: 'Redes Inalámbricas',
         description:
-          'Creating secure, efficient, and user-friendly websites that deliver exceptional experiences and lasting value.',
-        icon: 'tabler:list-check',
+          'Implementación y administración de dispositivos inalámbricos Unifi (UCG MAX, AP WiFi 6). Diseño de redes WiFi enterprise.',
+        icon: 'tabler:wifi',
       },
       {
-        title: 'Excellent Page Speed',
-        description:
-          'Having a good page speed impacts organic search ranking, improves user experience (UI/UX) and increase conversion rates.',
-        icon: 'tabler:rocket',
+        title: 'Mikrotik',
+        description: 'Creación y gestión de reglas de firewall, routing avanzado y QoS en equipos Mikrotik RouterOS.',
+        icon: 'tabler:server',
       },
       {
-        title: 'Search Engine Optimization (SEO)',
+        title: 'Administración Linux',
         description:
-          "SEO lies in its ability to enhance a website's visibility, driving organic traffic and enabling it to reach a wider audience.",
-        icon: 'tabler:arrows-right-left',
+          'Gestión de servidores Rocky Linux y Ubuntu Server. Configuración de servicios de red y seguridad.',
+        icon: 'tabler:brand-ubuntu',
       },
       {
-        title: 'Open to new ideas and contributions',
+        title: 'Servicios Web',
         description:
-          'Embracing a culture that is open to new ideas and contributions is integral fostering innovation, collaboration, and a dynamic user experience.',
-        icon: 'tabler:bulb',
+          'Configuración de CMS (WordPress y Joomla), DHCP, DNS y otros servicios esenciales de infraestructura.',
+        icon: 'tabler:world',
       },
     ]}
   />
@@ -104,34 +98,33 @@ const metadata = {
   <!-- Content Widget **************** -->
 
   <Content
+    id="experiencia"
     isReversed
-    tagline="Inside template"
-    title="AstroWind's Blueprint: Fun Meets Functionality!"
+    tagline="Experiencia"
+    title="Infraestructura de red confiable"
     items={[
       {
-        title: 'Built on top of Astro 5.0',
+        title: 'Equipamiento Cisco',
         description:
-          'Benefiting from the performance and developer-friendly features of this modern static site generator.',
+          'Experiencia práctica en routers y switches Cisco, implementando soluciones enterprise de alta disponibilidad.',
       },
       {
-        title: 'Styled using Tailwind CSS',
-        description:
-          'Facilitating rapid design and consistent styling with this highly popular utility-first CSS framework.',
+        title: 'Redes Inalámbricas',
+        description: 'Despliegue de redes WiFi corporativas con Ubiquiti Unifi, optimizadas para alto rendimiento.',
       },
       {
-        title: 'Cross-browser compatibility',
-        description:
-          'Ensure your website looks and functions consistently across various web browsers, delivering a seamless experience to all users.',
+        title: 'Seguridad de Red',
+        description: 'Implementación de políticas de seguridad mediante ACLs, VLANs y firewalls Mikrotik.',
       },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      alt: 'Colorful Image',
+      src: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Servidor de red y data center',
     }}
   >
     <Fragment slot="content">
-      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Building on modern foundations</h3>
-      Gain a competitive advantage by incorporating industry leading practices
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Infraestructura robusta</h3>
+      Cada red está diseñada para máxima confiabilidad y escalabilidad
     </Fragment>
 
     <Fragment slot="bg">
@@ -145,31 +138,28 @@ const metadata = {
     isAfterContent
     items={[
       {
-        title: 'High level of customization',
-        description: `Tailor the template effortlessly to match your brand's identity and requirements, making your website distinct and saving you time.`,
+        title: 'Soluciones Personalizadas',
+        description: `Diseño de infraestructura de red adaptada a las necesidades específicas de cada organización.`,
       },
       {
-        title: 'Multiple layout possibilities',
-        description:
-          'Explore various layout options to find the structure that best presents your content, enhancing user engagement and navigation.',
+        title: 'Alta Disponibilidad',
+        description: 'Redes diseñadas para máxima uptime con redundancia y balanceo de carga.',
       },
       {
-        title: 'Fully responsive design',
-        description:
-          "Ensure your website's optimal performance on various devices and screen sizes, providing a consistent and enjoyable user experience.",
+        title: 'Monitoreo Proactivo',
+        description: 'Implementación de sistemas de monitoreo para detectar y resolver problemas antes que afecten.',
       },
       {
-        title: 'Integration of media',
-        description:
-          'Seamlessly incorporate images, videos, and multimedia elements that enhance your content and engage visitors effectively.',
+        title: 'Documentación Completa',
+        description: 'Diagramas de red, configuraciones y procedimientos documentados para facilitar mantenimiento.',
       },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1600132806370-bf17e65e942f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2194&q=80',
-      alt: 'Blueprint Image',
+      src: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Cables de red y fibra óptica',
     }}
   >
-    <Fragment slot="content">Ensure your online presence truly represents you.</Fragment>
+    <Fragment slot="content">Tu red debe ser confiable y eficiente.</Fragment>
 
     <Fragment slot="bg">
       <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
@@ -183,31 +173,28 @@ const metadata = {
     isAfterContent
     items={[
       {
-        title: 'Enhanced user engagement',
-        description:
-          'Captivate your audience with interactive elements, intuitive navigation, and visually appealing layouts, encouraging longer visits.',
+        title: 'Optimización de Red',
+        description: 'Análisis y optimización de rendimiento de red para garantizar máxima velocidad y eficiencia.',
       },
       {
-        title: 'Continuous improvement',
-        description:
-          'Ensure your website stays aligned with the latest trends and technologies through regular updates and enhancements.',
+        title: 'Actualización Continua',
+        description: 'Mantengo las redes actualizadas con firmware, parches de seguridad y mejores prácticas.',
       },
       {
-        title: 'Time and resource efficiency',
-        description:
-          'Skip the time-consuming process of building a website from scratch and launch your online presence sooner with AstroWind.',
+        title: 'Implementación Rápida',
+        description: 'Despliegue eficiente de infraestructura de red minimizando tiempo de inactividad.',
       },
       {
-        title: 'Community support',
-        description: `Join the growing AstroWind community for insights, resources, and assistance, ensuring you're never alone on your web development journey.`,
+        title: 'Soporte Técnico',
+        description: `Asistencia técnica y resolución de problemas para mantener tu red operativa 24/7.`,
       },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1611462985358-60d3498e0364?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      alt: 'Astronauts Image',
+      src: 'https://images.unsplash.com/photo-1551808525-51a94da548ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Centro de datos y servidores',
     }}
   >
-    <Fragment slot="content">Designed to foster growth and success.</Fragment>
+    <Fragment slot="content">Diseñado para máximo rendimiento y confiabilidad.</Fragment>
 
     <Fragment slot="bg">
       <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
@@ -217,93 +204,88 @@ const metadata = {
   <!-- Steps Widget ****************** -->
 
   <Steps
-    title="Get your dream website up and running in no time with AstroWind."
+    title="Metodología de implementación de redes"
     items={[
       {
-        title: 'Step 1: <span class="font-medium">Download</span>',
+        title: 'Paso 1: <span class="font-medium">Análisis y Diseño</span>',
         description:
-          "Kickstart with GitHub! Either fork the AstroWind template or simply click 'Use this template'. Your canvas awaits, ready for your digital masterpiece. In just a few clicks, you've already set the foundation.",
-        icon: 'tabler:package',
+          'Evaluación de necesidades, diseño de topología de red y planificación de direccionamiento IP. Documentación completa del proyecto.',
+        icon: 'tabler:topology-ring',
       },
       {
-        title: 'Step 2: <span class="font-medium">Add content</span>',
+        title: 'Paso 2: <span class="font-medium">Configuración</span>',
         description:
-          "Pour your vision into it. Add images, text, and all that jazz to breathe life into your digital space. Remember, it's the content that tells your story, so make it captivating.",
-        icon: 'tabler:letter-case',
+          'Implementación de configuraciones en routers, switches y firewalls. Setup de VLANs, routing protocols y políticas de seguridad.',
+        icon: 'tabler:settings',
       },
       {
-        title: 'Step 3: <span class="font-medium">Customize styles</span>',
+        title: 'Paso 3: <span class="font-medium">Testing & Optimización</span>',
         description:
-          'Give it your personal touch. Tailor colors, fonts, and layouts until it feels just right. Your unique flair, amplified by AstroWind! Precision in design ensures a seamless user experience.',
-        icon: 'tabler:paint',
+          'Pruebas exhaustivas de conectividad, rendimiento y seguridad. Optimización de parámetros y documentación de configuraciones.',
+        icon: 'tabler:test-pipe',
       },
       {
-        title: 'Ready!',
+        title: '¡En Producción!',
         icon: 'tabler:check',
       },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1616198814651-e71f960c3180?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80',
-      alt: 'Steps image',
+      src: 'https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80',
+      alt: 'Configuración de equipos de red',
     }}
   />
 
   <!-- Features2 Widget ************** -->
 
   <Features2
-    title="Most used widgets"
-    subtitle="Provides frequently used components for building websites using Tailwind CSS"
-    tagline="Components"
+    title="Tecnologías y Equipamiento"
+    subtitle="Experiencia práctica con las principales marcas y tecnologías de networking"
+    tagline="Stack Técnico"
     items={[
       {
-        title: 'Headers',
-        description: "Ever tried driving without GPS? Boom! That's why websites need headers for direction.",
+        title: 'Cisco IOS',
+        description: 'Routers y Switches Cisco - Configuración de protocolos de routing, switching y seguridad.',
         icon: 'flat-color-icons:template',
       },
       {
-        title: 'Heros',
-        description:
-          "Picture a superhero landing – epic, right? That's the job of a Hero section, making grand entrances!",
+        title: 'Mikrotik RouterOS',
+        description: 'Firewall, routing avanzado, QoS y bandwidth management en plataforma Mikrotik.',
         icon: 'flat-color-icons:gallery',
       },
       {
-        title: 'Features',
-        description:
-          'Where websites strut their stuff and show off superpowers. No holding back on the bragging rights here!',
-        icon: 'flat-color-icons:approval',
+        title: 'Ubiquiti Unifi',
+        description: 'UCG MAX, Access Points WiFi 6 - Redes inalámbricas empresariales de alto rendimiento.',
+        icon: 'flat-color-icons:database',
       },
       {
-        title: 'Content',
-        description:
-          "Dive into the meat and potatoes of a site; without it, you'd just be window shopping. Content is king.",
+        title: 'Protocolos',
+        description: 'OSPF, BGP, EIGRP, VLANs, STP, VRRP - Implementación de protocolos de red avanzados.',
         icon: 'flat-color-icons:document',
       },
       {
-        title: 'Call-to-Action',
-        description:
-          'That enthusiastic friend who\'s always urging, "Do it! Do it!"? Yeah, that\'s this button nudging you towards adventure.',
+        title: 'Linux Server',
+        description: 'Rocky Linux, Ubuntu Server - Administración de servidores y servicios de red.',
         icon: 'flat-color-icons:advertising',
       },
       {
-        title: 'Pricing',
-        description: 'Behold the dessert menu of the website world. Tempting choices await, can you resist?',
-        icon: 'flat-color-icons:currency-exchange',
+        title: 'Servicios de Red',
+        description: 'DHCP, DNS, FTP, SSH, VPN - Configuración y gestión de servicios esenciales.',
+        icon: 'flat-color-icons:approval',
       },
       {
-        title: 'Testimonial',
-        description: 'Step into the gossip corner! Here, other visitors spill the beans and share the juicy details.',
+        title: 'CMS Web',
+        description: 'WordPress, Joomla - Despliegue y configuración de sitios web corporativos.',
         icon: 'flat-color-icons:voice-presentation',
       },
       {
-        title: 'Contact',
-        description:
-          'Like a digital mailbox, but faster! Drop a line, ask a question, or send a virtual high-five. Ding! Message in.',
+        title: 'Seguridad',
+        description: 'ACLs, Firewalls, VPNs, Port Security - Implementación de políticas de seguridad de red.',
         icon: 'flat-color-icons:business-contact',
       },
       {
-        title: 'Footers',
-        description: "The footer's like the credits of a movie but sprinkled with easter eggs. Time to hunt!",
-        icon: 'flat-color-icons:database',
+        title: 'Monitoreo',
+        description: 'SNMP, Syslog, NetFlow - Herramientas de monitoreo y análisis de tráfico de red.',
+        icon: 'flat-color-icons:currency-exchange',
       },
     ]}
   >
@@ -315,50 +297,49 @@ const metadata = {
   <!-- HighlightedPosts Widget ******* -->
 
   <BlogLatestPosts
-    title="Find out more content in our Blog"
-    information={`The blog is used to display AstroWind documentation.
-                        Each new article will be an important step that you will need to know to be an expert in creating a website using Astro + Tailwind CSS.
-                        Astro is a very interesting technology. Thanks.
+    title="Últimas publicaciones del blog"
+    information={`Comparto conocimientos sobre redes, telecomunicaciones, configuración de equipos y casos de estudio. 
+                        Tutoriales prácticos, tips de troubleshooting y las últimas novedades en networking.
                 `}
   />
 
   <!-- FAQs Widget ******************* -->
 
   <FAQs
-    title="Frequently Asked Questions"
-    subtitle="Dive into the following questions to gain insights into the powerful features that AstroWind offers and how it can elevate your web development journey."
+    title="Preguntas Frecuentes"
+    subtitle="Respuestas a las preguntas más comunes sobre servicios de infraestructura de red."
     tagline="FAQs"
     classes={{ container: 'max-w-6xl' }}
     items={[
       {
-        title: 'Why AstroWind?',
+        title: '¿Qué servicios de red ofreces?',
         description:
-          "Michael Knight a young loner on a crusade to champion the cause of the innocent. The helpless. The powerless in a world of criminals who operate above the law. Here he comes Here comes Speed Racer. He's a demon on wheels.",
+          'Diseño e implementación de redes LAN/WAN, configuración de routers y switches Cisco, despliegue de redes WiFi empresariales con Unifi, configuración de firewalls Mikrotik, y administración de servidores Linux. También servicios de optimización y troubleshooting.',
       },
       {
-        title: 'What do I need to start?',
+        title: '¿Cuánto tiempo toma implementar una red?',
         description:
-          'Space, the final frontier. These are the voyages of the Starship Enterprise. Its five-year mission: to explore strange new worlds. Many say exploration is part of our destiny, but it’s actually our duty to future generations.',
+          'Depende del tamaño y complejidad. Una red pequeña (10-20 dispositivos) puede tomar 2-5 días, mientras que redes empresariales más grandes pueden requerir 2-4 semanas. Incluye diseño, configuración, testing y documentación.',
       },
       {
-        title: 'How to install the Astro + Tailwind CSS template?',
+        title: '¿Ofreces soporte y mantenimiento?',
         description:
-          "Well, the way they make shows is, they make one show. That show's called a pilot. Then they show that show to the people who make shows, and on the strength of that one show they decide if they're going to make more shows.",
+          'Sí, ofrezco contratos de mantenimiento que incluyen monitoreo proactivo, actualizaciones de firmware, optimización de rendimiento, troubleshooting y soporte técnico 24/7. Mantengo tu red funcionando sin interrupciones.',
       },
       {
-        title: "What's something that you don't understand?",
+        title: '¿Trabajas con equipos de otras marcas además de Cisco?',
         description:
-          "A flower in my garden, a mystery in my panties. Heart attack never stopped old Big Bear. I didn't even know we were calling him Big Bear.",
+          'Sí, tengo experiencia con múltiples fabricantes incluyendo Mikrotik, Ubiquiti Unifi, HP/Aruba, entre otros. Me adapto al presupuesto y necesidades específicas de cada cliente recomendando la mejor solución.',
       },
       {
-        title: 'What is something that you would like to try again?',
+        title: '¿Qué incluye el servicio de configuración?',
         description:
-          "A business big enough that it could be listed on the NASDAQ goes belly up. Disappears! It ceases to exist without me. No, you clearly don't know who you're talking to, so let me clue you in.",
+          'Incluye diseño de topología, direccionamiento IP, configuración de VLANs, routing protocols (OSPF, EIGRP), políticas de seguridad (ACLs), QoS, redundancia, pruebas exhaustivas y documentación técnica completa.',
       },
       {
-        title: 'If you could only ask one question to each person you meet, what would that question be?',
+        title: '¿Ofreces capacitación?',
         description:
-          "This is not about revenge. This is about justice. A lot of things can change in twelve years, Admiral. Well, that's certainly good to know. About four years. I got tired of hearing how young I looked.",
+          'Sí, puedo capacitar a tu equipo IT en las configuraciones implementadas, mejores prácticas de administración de red, y procedimientos de troubleshooting básico para que puedan mantener la red operativa.',
       },
     ]}
   />
@@ -367,10 +348,10 @@ const metadata = {
 
   <Stats
     stats={[
-      { title: 'Downloads', amount: '132K' },
-      { title: 'Stars', amount: '24.8K' },
-      { title: 'Forks', amount: '10.3K' },
-      { title: 'Users', amount: '48.4K' },
+      { title: 'Edad', amount: '19' },
+      { title: 'Certificaciones', amount: '2' },
+      { title: 'Tecnologías', amount: '10+' },
+      { title: 'Redes Configuradas', amount: '15+' },
     ]}
   />
 
@@ -380,20 +361,21 @@ const metadata = {
     actions={[
       {
         variant: 'primary',
-        text: 'Get template',
-        href: 'https://github.com/arthelokyo/astrowind',
-        target: '_blank',
-        icon: 'tabler:download',
+        text: 'Solicitar Cotización',
+        href: '/contact',
+        icon: 'tabler:send',
       },
     ]}
   >
     <Fragment slot="title">
-      Astro&nbsp;+&nbsp;<br class="block sm:hidden" /><span class="sm:whitespace-nowrap">Tailwind CSS</span>
+      ¿Necesitas infraestructura de red<br class="block sm:hidden" /><span class="sm:whitespace-nowrap">
+        confiable y profesional?</span
+      >
     </Fragment>
 
     <Fragment slot="subtitle">
-      Be very surprised by these huge fake numbers you are seeing on this page. <br class="hidden md:inline" />Don't
-      waste more time! :P
+      Trabajemos juntos para diseñar e implementar la red perfecta. <br class="hidden md:inline" />
+      Contáctame para una consulta gratuita.
     </Fragment>
   </CallToAction>
 </Layout>

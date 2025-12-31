@@ -12,6 +12,11 @@ export default {
         accent: 'var(--aw-color-accent)',
         default: 'var(--aw-color-text-default)',
         muted: 'var(--aw-color-text-muted)',
+        // Paleta personalizada de telecomunicaciones
+        'blue-electric': '#0A66C2',
+        'cyan-teal': '#00B5AD',
+        'gray-dark': '#222831',
+        'gray-medium': '#6C7A89',
       },
       fontFamily: {
         sans: ['var(--aw-font-sans, ui-sans-serif)', ...defaultTheme.fontFamily.sans],

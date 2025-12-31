@@ -7,7 +7,7 @@ import Steps2 from '~/components/widgets/Steps2.astro';
 import Layout from '~/layouts/PageLayout.astro';
 
 const metadata = {
-  title: 'About us',
+  title: 'Sobre mí',
 };
 ---
 
@@ -15,61 +15,61 @@ const metadata = {
   <!-- Hero Widget ******************* -->
 
   <Hero
-    tagline="About us"
+    tagline="Sobre mí"
     image={{
-      src: 'https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      alt: 'Caos Image',
+      src: 'https://mvarela.jdevcloud.com/wp-content/uploads/2025/12/image-28.png',
+      alt: 'Matias Varela',
     }}
   >
     <Fragment slot="title">
-      Elevate your online presence with our <br />
-      <span class="text-accent dark:text-white"> Beautiful Website Templates</span>
+      Matias Varela<br />
+      <span class="text-accent dark:text-white">Técnico en Telecomunicaciones y Redes</span>
     </Fragment>
 
     <Fragment slot="subtitle">
-      Donec efficitur, ipsum quis congue luctus, mauris magna convallis mauris, eu auctor nisi lectus non augue. Donec
-      quis lorem non massa vulputate efficitur ac at turpis. Sed tincidunt ex a nunc convallis, et lobortis nisi tempus.
-      Suspendisse vitae nisi eget tortor luctus maximus sed non lectus.
+      Tengo 19 años y soy egresado de la Universidad Técnica Federico Santa María en Técnico en Telecomunicaciones y
+      Redes. También cuento con título de enseñanza media en Conectividad y Redes. Me especializo en diseño,
+      implementación y administración de infraestructuras de red con enfoque en Cisco, Mikrotik y tecnologías
+      inalámbricas Unifi.
     </Fragment>
   </Hero>
 
   <!-- Stats Widget ****************** -->
 
   <Stats
-    title="Statistics about us"
+    title="Mi perfil profesional"
     stats={[
-      { title: 'Offices', amount: '4' },
-      { title: 'Employees', amount: '248' },
-      { title: 'Templates', amount: '12' },
-      { title: 'Awards', amount: '24' },
+      { title: 'Edad', amount: '19' },
+      { title: 'Egresado UTFSM', amount: '2024' },
+      { title: 'Certificaciones', amount: '2' },
+      { title: 'Proyectos de Red', amount: '15+' },
     ]}
   />
 
   <!-- Features3 Widget ************** -->
 
   <Features3
-    title="Our templates"
-    subtitle="Etiam scelerisque, enim eget vestibulum luctus, nibh mauris blandit nulla, nec vestibulum risus justo ut enim. Praesent lacinia diam et ante imperdiet euismod."
+    title="Competencias Técnicas"
+    subtitle="Formación técnica sólida y experiencia práctica en infraestructura de redes y telecomunicaciones."
     columns={3}
     isBeforeContent={true}
     items={[
       {
-        title: 'Educational',
+        title: 'Equipamiento Cisco',
         description:
-          'Morbi faucibus luctus quam, sit amet aliquet felis tempor id. Cras augue massa, ornare quis dignissim a, molestie vel nulla.',
-        icon: 'tabler:template',
+          'Diseño y despliegue con routers y switches Cisco. Configuración avanzada de infraestructura enterprise.',
+        icon: 'tabler:router',
       },
       {
-        title: 'Interior Design',
-        description:
-          'Vivamus porttitor, tortor convallis aliquam pretium, turpis enim consectetur elit, vitae egestas purus erat ac nunc nulla.',
-        icon: 'tabler:template',
+        title: 'Protocolos de Red',
+        description: 'Configuración experta de VLAN, NAT, ACL y OSPF. Implementación de routing y switching avanzado.',
+        icon: 'tabler:network',
       },
       {
-        title: 'Photography',
+        title: 'Redes Inalámbricas',
         description:
-          'Duis sed lectus in nisl vehicula porttitor eget quis odio. Aliquam erat volutpat. Nulla eleifend nulla id sem fermentum.',
-        icon: 'tabler:template',
+          'Implementación y administración de dispositivos Unifi (UCG MAX, AP WiFi 6). Redes WiFi empresariales.',
+        icon: 'tabler:wifi',
       },
     ]}
   />
@@ -81,68 +81,63 @@ const metadata = {
     isAfterContent={true}
     items={[
       {
-        title: 'E-commerce',
-        description:
-          'Rutrum non odio at vehicula. Proin ipsum justo, dignissim in vehicula sit amet, dignissim id quam. Sed ac tincidunt sapien.',
-        icon: 'tabler:template',
+        title: 'Mikrotik RouterOS',
+        description: 'Creación y gestión de reglas de firewall, routing avanzado, QoS y bandwidth management.',
+        icon: 'tabler:shield-lock',
       },
       {
-        title: 'Blog',
-        description:
-          'Nullam efficitur volutpat sem sed fringilla. Suspendisse et enim eu orci volutpat laoreet ac vitae libero.',
-        icon: 'tabler:template',
+        title: 'Administración Linux',
+        description: 'Gestión de servidores Rocky Linux y Ubuntu Server. Configuración de servicios de red.',
+        icon: 'tabler:brand-ubuntu',
       },
       {
-        title: 'Business',
-        description:
-          'Morbi et elit finibus, facilisis justo ut, pharetra ipsum. Donec efficitur, ipsum quis congue luctus, mauris magna.',
-        icon: 'tabler:template',
+        title: 'Servicios Web',
+        description: 'Configuración de CMS (WordPress y Joomla). Administración de DHCP, DNS y servicios de red.',
+        icon: 'tabler:world-www',
       },
       {
-        title: 'Branding',
+        title: 'Seguridad de Red',
         description:
-          'Suspendisse vitae nisi eget tortor luctus maximus sed non lectus. Cras malesuada pretium placerat. Nullam venenatis dolor a ante rhoncus.',
-        icon: 'tabler:template',
+          'Implementación de políticas de seguridad, ACLs, firewalls y VPNs para protección de infraestructura.',
+        icon: 'tabler:lock',
       },
       {
-        title: 'Medical',
-        description:
-          'Vestibulum malesuada lacus id nibh posuere feugiat. Nam volutpat nulla a felis ultrices, id suscipit mauris congue. In hac habitasse platea dictumst.',
-        icon: 'tabler:template',
+        title: 'Troubleshooting',
+        description: 'Diagnóstico y resolución de problemas de conectividad, rendimiento y configuración de red.',
+        icon: 'tabler:tool',
       },
       {
-        title: 'Fashion Design',
-        description:
-          'Maecenas eu tellus eget est scelerisque lacinia et a diam. Aliquam velit lorem, vehicula id fermentum et, rhoncus et purus.',
-        icon: 'tabler:template',
+        title: 'Documentación Técnica',
+        description: 'Elaboración de diagramas de red, documentación de configuraciones y procedimientos técnicos.',
+        icon: 'tabler:file-description',
       },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
-      alt: 'Colorful Image',
+      src: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
+      alt: 'Switches y routers de red',
     }}
   />
 
   <!-- Steps2 Widget ****************** -->
 
   <Steps2
-    title="Our values"
-    subtitle="Maecenas eu tellus eget est scelerisque lacinia et a diam. Aliquam velit lorem, vehicula id fermentum et, rhoncus et purus. Nulla facilisi. Vestibulum malesuada lacus."
+    title="Formación Académica"
+    subtitle="Educación técnica especializada en telecomunicaciones, redes y conectividad."
     items={[
       {
-        title: 'Customer-centric approach',
+        title: 'Técnico en Telecomunicaciones y Redes',
         description:
-          'Donec id nibh neque. Quisque et fermentum tortor. Fusce vitae dolor a mauris dignissim commodo. Ut eleifend luctus condimentum.',
+          'Universidad Técnica Federico Santa María (UTFSM) - Egresado 2024. Formación integral en diseño, implementación y administración de redes de telecomunicaciones.',
       },
       {
-        title: 'Constant Improvement',
+        title: 'Conectividad y Redes (Enseñanza Media)',
         description:
-          'Phasellus laoreet fermentum venenatis. Vivamus dapibus pulvinar arcu eget mattis. Fusce eget mauris leo.',
+          'Título técnico de nivel medio en Conectividad y Redes. Fundamentos de networking, cableado estructurado y configuración básica de equipos.',
       },
       {
-        title: 'Ethical Practices',
+        title: 'Certificaciones',
         description:
-          'Vestibulum imperdiet libero et lectus molestie, et maximus augue porta. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.',
+          'Conocimientos en equipamiento Cisco, Mikrotik y Ubiquiti Unifi. Experiencia práctica con tecnologías de routing, switching y redes inalámbricas.',
       },
     ]}
   />
@@ -150,30 +145,31 @@ const metadata = {
   <!-- Steps2 Widget ****************** -->
 
   <Steps2
-    title="Achievements"
-    subtitle="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi sagittis, quam nec venenatis lobortis, mi risus tempus nulla, sed porttitor est nibh at nulla."
+    title="Experiencia Técnica"
+    subtitle="Proyectos y experiencia práctica en infraestructura de redes y telecomunicaciones."
     isReversed={true}
     callToAction={{
-      text: 'See more',
-      href: '/',
+      text: 'Ver habilidades',
+      href: '/#habilidades',
     }}
     items={[
       {
-        title: 'Global reach',
-        description: 'Nam malesuada urna in enim imperdiet tincidunt. Phasellus non tincidunt nisi, at elementum mi.',
-        icon: 'tabler:globe',
+        title: 'Diseño de Redes',
+        description:
+          'Planificación y diseño de topologías de red escalables, direccionamiento IP y segmentación con VLANs.',
+        icon: 'tabler:topology-ring',
       },
       {
-        title: 'Positive customer feedback and reviews',
+        title: 'Implementación de Infraestructura',
         description:
-          'Cras semper nulla leo, eget laoreet erat cursus sed. Praesent faucibus massa in purus iaculis dictum.',
-        icon: 'tabler:message-star',
+          'Despliegue de redes LAN/WAN, configuración de equipos Cisco, Mikrotik y Unifi, optimización de rendimiento.',
+        icon: 'tabler:server',
       },
       {
-        title: 'Awards and recognition as industry experts',
+        title: 'Soporte y Mantenimiento',
         description:
-          'Phasellus lacinia cursus velit, eu malesuada magna pretium eu. Etiam aliquet tellus purus, blandit lobortis ex rhoncus vitae.',
-        icon: 'tabler:award',
+          'Troubleshooting avanzado, actualizaciones de firmware, monitoreo de red y resolución de incidencias.',
+        icon: 'tabler:tool',
       },
     ]}
   />
@@ -181,47 +177,19 @@ const metadata = {
   <!-- Features2 Widget ************** -->
 
   <Features2
-    title="Our locations"
-    tagline="Find us"
-    columns={4}
-    items={[
-      {
-        title: 'EE.UU',
-        description: '1234 Lorem Ipsum St, 12345, Miami',
-      },
-      {
-        title: 'Spain',
-        description: '5678 Lorem Ipsum St, 56789, Madrid',
-      },
-      {
-        title: 'Australia',
-        description: '9012 Lorem Ipsum St, 90123, Sydney',
-      },
-      {
-        title: 'Brazil',
-        description: '3456 Lorem Ipsum St, 34567, São Paulo',
-      },
-    ]}
-  />
-
-  <!-- Features2 Widget ************** -->
-
-  <Features2
-    title="Technical Support"
-    tagline="Contact us"
+    title="¿Hablamos de tu proyecto?"
+    tagline="Contacto"
     columns={2}
     items={[
       {
-        title: 'Chat with us',
-        description:
-          'Integer luctus laoreet libero, auctor varius purus rutrum sit amet. Ut nec molestie nisi, quis eleifend mi.',
+        title: 'Envíame un mensaje',
+        description: 'Cuéntame sobre tu infraestructura de red actual o tus necesidades de implementación.',
         icon: 'tabler:messages',
       },
       {
-        title: 'Call us',
-        description:
-          'Mauris faucibus finibus orci, in posuere elit viverra non. In hac habitasse platea dictumst. Cras lobortis metus a hendrerit congue.',
-        icon: 'tabler:headset',
+        title: 'Consulta gratuita',
+        description: 'Conversemos sobre tus requerimientos y cómo puedo ayudarte a optimizar tu red.',
+        icon: 'tabler:phone',
       },
     ]}
   />
